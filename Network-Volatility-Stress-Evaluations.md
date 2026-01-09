@@ -21,4 +21,5 @@ The baseline scenario uses a steady stream with no jitter, bursts, or outages.
 <img src="https://github.com/user-attachments/assets/6153d42f-437f-42cc-80b6-4f2e1bfe9518" alt="network_volatility_latency_p50" style="max-width: 900px; width: 100%; height: auto;" />
 
 <img src="https://github.com/user-attachments/assets/4f4abedb-94d3-415d-9ee1-a452d89e7d8b" alt="network_volatility_mem_avg" style="max-width: 900px; width: 100%; height: auto;" />
-<img width="4169" height="2969" alt="network_volatility_throughput" src="https://github.com/user-attachments/assets/26677795-f03e-4653-87ab-847c2b111fe2" />
+
+<img src="https://github.com/user-attachments/assets/26677795-f03e-4653-87ab-847c2b111fe2" alt="network_volatility_throughput" style="max-width: 900px; width: 100%; height: auto;" />
